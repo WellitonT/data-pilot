@@ -2,8 +2,6 @@
 
 Painel de vendas em Python (**Streamlit** + **Plotly**) integrado a um **chat com agente de IA via OpenRouter** usando chamada de ferramentas (*tool calling*) sem frameworks de agentes.
 
-> **Regra de ouro:** o **Python calcula**, a **IA só explica**. O modelo de linguagem nunca recebe a tabela crua para fazer contas de cabeça — ele escolhe qual função Python chamar e responde em português apenas com os números exatos devolvidos pelo código.
-
 ---
 
 ## O Que o Data Pilot Faz
