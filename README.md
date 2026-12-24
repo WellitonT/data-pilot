@@ -174,12 +174,3 @@ python -m unittest discover -s tests -v
 ```
 
 ---
-
-## Checklist Antes de Publicar no GitHub
-
-- [x] `.env` está no `.gitignore` e apenas `.env.example` foi versionado
-- [x] Números do chat vêm das mesmas funções Python usadas no painel
-- [x] Todo arquivo e pasta citado neste README existe e tem conteúdo
-- [x] Nome do repositório legível, em minúsculas e sem acento (`data-pilot`)
-- [ ] Adicionar prints do painel e de uma conversa respondida ao publicar seu portfólio
-- [ ] Enviar no desafio o link do repositório público (ex.: `https://github.com/SEU-USUARIO/data-pilot`)
